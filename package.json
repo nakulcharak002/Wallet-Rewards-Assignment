@@ -1,0 +1,14 @@
+{
+  "name": "wallet-rewards-system",
+  "version": "1.0.0",
+  "description": "Wallet & Rewards System",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "test": "node test-client.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "axios": "^1.6.0"
+  }
+}
